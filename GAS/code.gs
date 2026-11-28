@@ -77,10 +77,7 @@ function handleAction_(payload) {
 
 function validateApp_(data) {
   if (!data || !String(data.name || "").trim()) throw new Error("กรุณาระบุชื่อแอป");
-  const validUrl = value => {
-    try { const u = new URL(String(value)); return u.protocol === "https:" || u.protocol === "http:"; }
-    catch (_) { return false; }
-  };
+  const validUrl = value => /^https?:\\/\\/[^\\s]+$/i.test(String(value || "").trim());
   if (!validUrl(data.icon) || !validUrl(data.link)) throw new Error("ลิงก์ไอคอนหรือ URL แอปไม่ถูกต้อง");
   return {
     name: String(data.name).trim(),
