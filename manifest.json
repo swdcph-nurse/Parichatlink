@@ -1,10 +1,10 @@
 {
-  "name": "รวม APP พิเศษปาริฉัตร",
-  "short_name": "APP ปาริฉัตร",
+  "name": "ParichatLink - หอผู้ป่วยพิเศษปาริฉัตร",
+  "short_name": "ParichatLink",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f0fdfa",
-  "theme_color": "#0d9488",
+  "background_color": "#f6fbfa",
+  "theme_color": "#0f766e",
   "icons": [
     {
       "src": "./icon.png",
